@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 402" width="1400" height="402">
+<defs>
+<linearGradient id="bg" x2="1" y2=".45"><stop stop-color="#070e20"/><stop offset=".55" stop-color="#111b48"/><stop offset="1" stop-color="#422289"/></linearGradient>
+<linearGradient id="panel" x2="1" y2="1"><stop stop-color="#99f6ff"/><stop offset=".38" stop-color="#448aff"/><stop offset="1" stop-color="#7641ff"/></linearGradient>
+<linearGradient id="paper" x2=".85" y2=".85"><stop stop-color="white"/><stop offset="1" stop-color="#bdcaff"/></linearGradient>
+</defs>
+<rect width="1400" height="402" rx="32" fill="url(#bg)"/>
+<g fill="none" stroke="#a2bbff" stroke-opacity=".25" transform="rotate(-22 1080 195)"><ellipse cx="1080" cy="195" rx="335" ry="138"/><ellipse cx="1080" cy="195" rx="391" ry="172"/><circle cx="750" cy="171" r="6" fill="#8aeaff"/></g>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="75" y="99" letter-spacing="4" font-weight="700" font-size="18" fill="#9fcfff">WINDOWS   /   ANDROID</text>
+<text x="70" y="201" font-size="87" letter-spacing="-4" font-weight="700" fill="#fcfcff">FluxFile <tspan fill="#adbcff" font-weight="400">Studio</tspan></text>
+<text x="75" y="274" font-size="32" fill="#d2dafb">Every file. One workspace.</text>
+<text x="75" y="332" font-size="21" fill="#9aaedf">PDF   ·   Images   ·   Archives   ·   Text   ·   Checksums</text>
+</g>
+<g transform="translate(855,25) rotate(-9,220,160)">
+<rect x="60" y="22" width="165" height="222" rx="17" fill="url(#paper)" transform="rotate(-12 160 155)"/>
+<path d="M58 72l89 -20M64 99l104 -23M70 124l60 -13" stroke="#727ffc" stroke-width="12" stroke-linecap="round"/>
+<g transform="rotate(17 296 146)"><rect x="207" y="27" width="165" height="222" rx="19" fill="url(#paper)"/><rect x="222" y="42" width="135" height="121" rx="10" fill="#9c8be9"/><circle cx="315" cy="75" r="18" fill="white"/><path d="M222 153l53 -67 42 43 40 -15v49H222Z" fill="#565bc7"/></g>
+<path d="M25 134h114l41 38h221q24 0 24 26v111q0 24 -27 24H35q-28 0 -28 -26V160q0 -26 18 -26Z" fill="url(#panel)" stroke="#bceaff" stroke-width="3"/>
+<path d="M170 211h99l-10 22h-56l-5 14h43l-9 22h-41l-10 26h-27Z" fill="white"/></g></svg>
