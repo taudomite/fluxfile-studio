@@ -20,3 +20,15 @@ The first alpha is in development. Work includes PDF organization, image convers
 No public installers are available yet. When released, choose the Windows setup executable or Android APK for your architecture. Check its SHA-256 against the release notes before installing. Keep the original files and review results before sharing.
 
 Please leave personal documents and filenames out of issue reports.
+
+## Workspace preview
+
+The shared alpha interface at desktop width. Native installation testing is still in progress.
+
+![FluxFile Studio alpha workspace](workspace.png)
+
+## Verification
+
+[Android public certificate](android.cer) · [Tauri updater public key](updater.pub)
+
+The updater signature is separate from Windows Authenticode.
